@@ -9,8 +9,10 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/briva10102/briva10102/output/github-snake.svg" width="95%"/>
-
+<img
+  src="https://raw.githubusercontent.com/buildsbybriva/buildsbybriva/output/github-snake.svg"
+  width="100%"
+/>
 </div>
 
 
