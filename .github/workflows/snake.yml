@@ -19,7 +19,7 @@ jobs:
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: briva10102
+          github_user_name: buildsbybriva
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
