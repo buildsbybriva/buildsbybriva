@@ -10,7 +10,7 @@
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/buildsbybriva/buildsbybriva/output/github-snake.svg"
+  src="https://raw.githubusercontent.com/buildsbybriva/buildsbybriva/output/github-snake.gif"
   width="100%"
 />
 </div>
